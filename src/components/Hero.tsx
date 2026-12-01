@@ -13,7 +13,7 @@ export default function Hero() {
           className="w-full h-full object-cover"
         >
           <source 
-            src="https://assets.mixkit.co/videos/preview/mixkit-hands-holding-a-professional-camera-42931-large.mp4" 
+            src="cinekita.mp4" 
             type="video/mp4" 
           />
           Votre navigateur ne supporte pas la lecture de vidéos.
