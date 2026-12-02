@@ -1,3 +1,4 @@
+import Image from "next/image";
 export default function Navbar() {
   return (
     <header className="bg-black text-white shadow-md border-b border-[#430c0a]/40">
@@ -12,7 +13,13 @@ export default function Navbar() {
 
         {/* Logo Cinékita (centré) */}
         <div className="text-3xl font-black tracking-widest text-white">
-          CINÉ<span className="text-[#430c0a]">K</span>ITA
+          <Image
+        src="/logo1.png"
+        alt="Logo de mon site"
+        width={150}
+        height={40}
+        loading="eager" // Charge le logo immédiatement (recommandé pour le header)
+      />
         </div>
 
         {/* Recherche et Compte */}
