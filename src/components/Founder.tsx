@@ -5,11 +5,11 @@ export default function Founder() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           
           {/* Photo de la fondatrice (Simulation avec une image Unsplash pro ou une image placeholder) */}
-          <div className="relative h-[480px] w-full rounded-2xl overflow-hidden shadow-2xl bg-[#eaddcf] flex items-center justify-center p-4">
+          <div className="relative h-[480px] w-full rounded-2xl overflow-hidden shadow-xl bg-white flex items-center justify-center">
   <img 
-    src="MADEKA-2.png" 
+    src="photo.png" 
     alt="Madéka Kouadio-Timmerman"
-    className="h-full w-full object-contain drop-shadow-md"
+    className="h-full w-full object-contain p-2"
   />
 </div>
 
