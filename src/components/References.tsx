@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 
 export default function References() {
   return (
-    <section className="py-24 bg-[#f4edde] text-[#1a1a1a] px-4 md:px-8 border-t border-gray-300">
+    <section className="py-24 bg-[#FEFEFE] text-[#1a1a1a] px-4 md:px-8 border-t border-gray-300">
       <div className="max-w-7xl mx-auto">
         
         {/* En-tête de la section */}
