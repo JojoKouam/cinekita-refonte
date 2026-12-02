@@ -8,7 +8,7 @@ export default function Stats() {
          'opacity-20' permet de rendre l'image discrète pour que le texte reste bien lisible.
       */}
       <div 
-        className="absolute inset-0 bg-[url('/cinema-bg.jpg')] bg-cover bg-center opacity-20 z-0 pointer-events-none"
+        className="absolute inset-0 bg-[url('/cinema-bg.jpg')] bg-cover bg-center opacity-40 z-0 pointer-events-none"
       ></div>
 
       {/* Voile noir supplémentaire pour garantir la lisibilité du texte */}
